@@ -36,8 +36,9 @@ done
 
 echo "== FCC MBA raw (June 2016 tarball, ~2.4 GB) -> $RAW/fcc"
 FCC_TAR="$RAW/fcc/data-raw-2016-jun.tar.gz"
+# Direct link (Akamai may return 403 without a normal browser / residential IP).
 FCC_URL_HTTP="http://data.fcc.gov/download/measuring-broadband-america/2016/data-raw-2016-jun.tar.gz"
-FCC_URL_HTTPS="https://data.fcc.gov/download/measuring-broadband-america/2016/data-raw-2016-jun.tar.gz"
+FCC_PAGE="https://www.fcc.gov/reports-research/reports/measuring-broadband-america/raw-data-measuring-broadband-america-2016"
 
 if [[ -f "$FCC_TAR" ]] && [[ ! -s "$FCC_TAR" ]]; then
   echo "  removing empty/failed tarball: $FCC_TAR"
@@ -47,22 +48,19 @@ fi
 if [[ ! -f "$FCC_TAR" ]] || [[ ! -s "$FCC_TAR" ]]; then
   _ua="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   if command -v curl >/dev/null 2>&1; then
-    echo "  trying curl (HTTPS + browser UA) ..."
-    curl -fSL --retry 3 --retry-delay 2 -A "$_ua" -o "$FCC_TAR" "$FCC_URL_HTTPS" \
-      || curl -fSL --retry 3 --retry-delay 2 -A "$_ua" -o "$FCC_TAR" "$FCC_URL_HTTP" \
-      || true
+    echo "  trying curl (HTTP + browser UA) ..."
+    curl -fSL --retry 3 --retry-delay 2 -A "$_ua" -o "$FCC_TAR" "$FCC_URL_HTTP" || true
   fi
   if [[ ! -s "$FCC_TAR" ]] && command -v wget >/dev/null 2>&1; then
-    echo "  trying wget (HTTPS + browser UA) ..."
-    wget -q --user-agent="$_ua" -O "$FCC_TAR" "$FCC_URL_HTTPS" \
-      || wget -q --user-agent="$_ua" -O "$FCC_TAR" "$FCC_URL_HTTP" \
-      || true
+    echo "  trying wget (HTTP + browser UA) ..."
+    wget -q --user-agent="$_ua" -O "$FCC_TAR" "$FCC_URL_HTTP" || true
   fi
 fi
 
 if [[ ! -s "$FCC_TAR" ]]; then
   echo "WARN: FCC tarball missing or empty at $FCC_TAR"
-  echo "      Download manually from https://www.fcc.gov/reports-research/reports/measuring-broadband-america/raw-data-measuring-broadband-america-2016"
+  echo "      Akamai often blocks scripted downloads (403). Save data-raw-2016-jun.tar.gz from:"
+  echo "      $FCC_PAGE"
   rm -f "$FCC_TAR"
 else
   echo "  FCC tarball OK ($(du -h "$FCC_TAR" | awk '{print $1}'))"
