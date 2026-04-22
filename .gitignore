@@ -1,0 +1,10 @@
+# Reproducible via ./download_raw_traces.sh — keep this repo small
+belgium/extracted/
+belgium/logs_all.zip
+
+hsdpa/
+
+fcc/data-raw*.tar.gz
+fcc/201*/
+fcc/2015*/
+fcc/2014*/
