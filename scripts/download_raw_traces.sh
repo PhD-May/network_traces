@@ -1,26 +1,25 @@
 #!/usr/bin/env bash
-# Download FCC / Norway HSDPA / Belgium raw traces into this directory:
-#   ./fcc/  ./hsdpa/  ./belgium/
+# Download FCC / Norway HSDPA / Belgium raw corpora into ./raw_traces/{fcc,hsdpa,belgium}/.
 #
 # Run from anywhere:
-#   bash /path/to/raw_traces/download_raw_traces.sh
+#   bash /path/to/network_traces/download_raw_traces.sh
 #
 # Env:
 #   SKIP_EXTRACT=1  — only download, do not tar -xzf / unzip (faster retry)
 
 set -euo pipefail
 
-RAW="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" && pwd)"
-cd "$RAW"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" && pwd)"
+cd "$ROOT"
+DATA="$ROOT/raw_traces"
+mkdir -p "$DATA/fcc" "$DATA/hsdpa" "$DATA/belgium"
 
-mkdir -p fcc hsdpa belgium
-
-echo "== Belgium 4G/LTE (zip) -> $RAW/belgium"
-if [[ ! -f belgium/logs_all.zip ]]; then
-  curl -fsSL -o belgium/logs_all.zip "http://users.ugent.be/~jvdrhoof/dataset-4g/logs/logs_all.zip"
+echo "== Belgium 4G/LTE (zip) -> $DATA/belgium"
+if [[ ! -f "$DATA/belgium/logs_all.zip" ]]; then
+  curl -fsSL -o "$DATA/belgium/logs_all.zip" "http://users.ugent.be/~jvdrhoof/dataset-4g/logs/logs_all.zip"
 fi
 if [[ "${SKIP_EXTRACT:-0}" != "1" ]]; then
-  unzip -o belgium/logs_all.zip -d belgium/extracted
+  unzip -o "$DATA/belgium/logs_all.zip" -d "$DATA/belgium/extracted"
 fi
 
 echo "== Norway HSDPA (Simula mirror; UIO URL from Pensieve README is often 404)"
@@ -31,11 +30,11 @@ for sub in \
   tram.ljabru-jernbanetorget \
   metro.kalbakken-jernbanetorget; do
   echo "  fetching $sub ..."
-  wget --no-check-certificate -q -r -np -l1 -A "*.log" -P hsdpa "$BASE/$sub/" || true
+  wget --no-check-certificate -q -r -np -l1 -A "*.log" -P "$DATA/hsdpa" "$BASE/$sub/" || true
 done
 
-echo "== FCC MBA raw (June 2016 tarball, ~2.4 GB) -> $RAW/fcc"
-FCC_TAR="$RAW/fcc/data-raw-2016-jun.tar.gz"
+echo "== FCC MBA raw (June 2016 tarball, ~2.4 GB) -> $DATA/fcc"
+FCC_TAR="$DATA/fcc/data-raw-2016-jun.tar.gz"
 # Direct link (Akamai may return 403 without a normal browser / residential IP).
 FCC_URL_HTTP="http://data.fcc.gov/download/measuring-broadband-america/2016/data-raw-2016-jun.tar.gz"
 FCC_PAGE="https://www.fcc.gov/reports-research/reports/measuring-broadband-america/raw-data-measuring-broadband-america-2016"
@@ -66,8 +65,8 @@ else
   echo "  FCC tarball OK ($(du -h "$FCC_TAR" | awk '{print $1}'))"
   if [[ "${SKIP_EXTRACT:-0}" != "1" ]]; then
     echo "  extracting (can take several minutes) ..."
-    tar -xzf "$FCC_TAR" -C "$RAW/fcc"
+    tar -xzf "$FCC_TAR" -C "$DATA/fcc"
   fi
 fi
 
-echo "Done. Layout: $RAW/{fcc,hsdpa,belgium}"
+echo "Done. Layout: $ROOT/raw_traces/{fcc,hsdpa,belgium}  (+ $ROOT/original_traces/ for processed traces)"

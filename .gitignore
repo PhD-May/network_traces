@@ -1,10 +1,14 @@
 # Reproducible via ./download_raw_traces.sh — keep this repo small
-belgium/extracted/
-belgium/logs_all.zip
+raw_traces/belgium/extracted/
+raw_traces/belgium/logs_all.zip
 
-hsdpa/
+raw_traces/hsdpa/
 
-fcc/data-raw*.tar.gz
-fcc/201*/
-fcc/2015*/
-fcc/2014*/
+raw_traces/fcc/data-raw*.tar.gz
+raw_traces/fcc/201*/
+raw_traces/fcc/2015*/
+raw_traces/fcc/2014*/
+
+# Pensieve-style train inputs (local): time_s + Mbit/s per line
+intermediate/pensieve_train/train/*
+!intermediate/pensieve_train/train/.gitkeep

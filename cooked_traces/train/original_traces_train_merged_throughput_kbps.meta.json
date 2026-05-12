@@ -1,0 +1,650 @@
+{
+  "schema": "throughput_kbps_series_json_v1",
+  "source_dir": "/Users/105218/doctor/network_traces/intermediate/pensieve_train/train",
+  "total_samples": 78997,
+  "implied_duration_s_emulator": 78997,
+  "files_merged": 127,
+  "manifest": [
+    {
+      "file": "bus.ljansbakken-oslo-report.2010-09-28_1407CEST.log",
+      "samples": 449,
+      "last_timestamp_s": 461.922
+    },
+    {
+      "file": "bus.ljansbakken-oslo-report.2010-09-29_1628CEST.log",
+      "samples": 626,
+      "last_timestamp_s": 635.47
+    },
+    {
+      "file": "bus.ljansbakken-oslo-report.2010-09-29_1823CEST.log",
+      "samples": 756,
+      "last_timestamp_s": 768.653
+    },
+    {
+      "file": "bus.ljansbakken-oslo-report.2010-09-29_1827CEST.log",
+      "samples": 533,
+      "last_timestamp_s": 542.256
+    },
+    {
+      "file": "bus.ljansbakken-oslo-report.2010-09-30_1058CEST.log",
+      "samples": 832,
+      "last_timestamp_s": 851.071
+    },
+    {
+      "file": "bus.ljansbakken-oslo-report.2010-09-30_1114CEST.log",
+      "samples": 1387,
+      "last_timestamp_s": 1413.288
+    },
+    {
+      "file": "bus.ljansbakken-oslo-report.2010-09-30_1133CEST.log",
+      "samples": 265,
+      "last_timestamp_s": 276.555
+    },
+    {
+      "file": "bus.ljansbakken-oslo-report.2011-01-29_1423CET.log",
+      "samples": 553,
+      "last_timestamp_s": 802.016
+    },
+    {
+      "file": "bus.ljansbakken-oslo-report.2011-01-29_1827CET.log",
+      "samples": 637,
+      "last_timestamp_s": 660.48
+    },
+    {
+      "file": "bus.ljansbakken-oslo-report.2011-01-30_1323CET.log",
+      "samples": 562,
+      "last_timestamp_s": 583.301
+    },
+    {
+      "file": "bus.ljansbakken-oslo-report.2011-01-31_1025CET.log",
+      "samples": 731,
+      "last_timestamp_s": 760.059
+    },
+    {
+      "file": "car.aarnes-elverum-report.2011-02-10_1611CET.log",
+      "samples": 3963,
+      "last_timestamp_s": 4206.974
+    },
+    {
+      "file": "car.snaroya-smestad-report.2011-02-14_2032CET.log",
+      "samples": 395,
+      "last_timestamp_s": 407.615
+    },
+    {
+      "file": "car.snaroya-smestad-report.2011-02-14_2051CET.log",
+      "samples": 382,
+      "last_timestamp_s": 398.755
+    },
+    {
+      "file": "car.snaroya-smestad-report.2011-02-14_2124CET.log",
+      "samples": 380,
+      "last_timestamp_s": 394.538
+    },
+    {
+      "file": "car.snaroya-smestad-report.2011-02-14_2139CET.log",
+      "samples": 385,
+      "last_timestamp_s": 398.02
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2010-09-20_1542CEST.log",
+      "samples": 945,
+      "last_timestamp_s": 970.356
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2010-09-21_1001CEST.log",
+      "samples": 1041,
+      "last_timestamp_s": 1066.086
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2010-09-21_1622CEST.log",
+      "samples": 1023,
+      "last_timestamp_s": 1052.204
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2010-09-22_0702CEST.log",
+      "samples": 1084,
+      "last_timestamp_s": 1109.166
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2010-09-23_1001CEST.log",
+      "samples": 958,
+      "last_timestamp_s": 987.782
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2010-09-28_1003CEST.log",
+      "samples": 953,
+      "last_timestamp_s": 978.271
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2010-09-29_0702CEST.log",
+      "samples": 945,
+      "last_timestamp_s": 961.603
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2011-01-29_1800CET.log",
+      "samples": 351,
+      "last_timestamp_s": 365.322
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2011-01-31_1830CET.log",
+      "samples": 351,
+      "last_timestamp_s": 366.664
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2011-02-01_0629CET.log",
+      "samples": 1067,
+      "last_timestamp_s": 1123.153
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2011-02-01_0740CET.log",
+      "samples": 1051,
+      "last_timestamp_s": 1097.517
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2011-02-01_0840CET.log",
+      "samples": 190,
+      "last_timestamp_s": 196.629
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2011-02-01_1000CET.log",
+      "samples": 34,
+      "last_timestamp_s": 36.479
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2011-02-01_1539CET.log",
+      "samples": 829,
+      "last_timestamp_s": 864.63
+    },
+    {
+      "file": "ferry.nesoddtangen-oslo-report.2011-02-01_1639CET.log",
+      "samples": 1052,
+      "last_timestamp_s": 1096.025
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-09-13_1003CEST.log",
+      "samples": 192,
+      "last_timestamp_s": 194.548
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-09-13_1046CEST.log",
+      "samples": 519,
+      "last_timestamp_s": 546.215
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-09-14_1038CEST.log",
+      "samples": 665,
+      "last_timestamp_s": 693.734
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-09-14_1415CEST.log",
+      "samples": 333,
+      "last_timestamp_s": 354.605
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-09-14_2303CEST.log",
+      "samples": 393,
+      "last_timestamp_s": 420.299
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-09-21_0742CEST.log",
+      "samples": 619,
+      "last_timestamp_s": 650.62
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-09-27_0942CEST.log",
+      "samples": 725,
+      "last_timestamp_s": 759.999
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-10-18_0951CEST.log",
+      "samples": 892,
+      "last_timestamp_s": 928.131
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-10-22_1458CEST.log",
+      "samples": 723,
+      "last_timestamp_s": 752.009
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-11-04_0957CET.log",
+      "samples": 728,
+      "last_timestamp_s": 764.133
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-11-11_1012CET.log",
+      "samples": 839,
+      "last_timestamp_s": 887.51
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2010-11-16_1857CET.log",
+      "samples": 813,
+      "last_timestamp_s": 849.679
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2011-01-31_1935CET.log",
+      "samples": 804,
+      "last_timestamp_s": 852.929
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2011-01-31_2356CET.log",
+      "samples": 519,
+      "last_timestamp_s": 539.026
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2011-02-01_1800CET.log",
+      "samples": 569,
+      "last_timestamp_s": 600.512
+    },
+    {
+      "file": "metro.kalbakken-jernbanetorget-report.2011-02-02_1251CET.log",
+      "samples": 679,
+      "last_timestamp_s": 713.723
+    },
+    {
+      "file": "trace_10322_http---edition.cnn.com",
+      "samples": 301,
+      "last_timestamp_s": 1500.0
+    },
+    {
+      "file": "trace_10367_http---www.facebook.com",
+      "samples": 14,
+      "last_timestamp_s": 65.0
+    },
+    {
+      "file": "trace_10730_http---www.facebook.com",
+      "samples": 336,
+      "last_timestamp_s": 1675.0
+    },
+    {
+      "file": "trace_11332_http---www.facebook.com",
+      "samples": 337,
+      "last_timestamp_s": 1680.0
+    },
+    {
+      "file": "trace_13092_http---www.amazon.com",
+      "samples": 50,
+      "last_timestamp_s": 245.0
+    },
+    {
+      "file": "trace_13562_http---www.facebook.com",
+      "samples": 345,
+      "last_timestamp_s": 1720.0
+    },
+    {
+      "file": "trace_14679_http---www.facebook.com",
+      "samples": 364,
+      "last_timestamp_s": 1815.0
+    },
+    {
+      "file": "trace_207336_http---www.amazon.com",
+      "samples": 370,
+      "last_timestamp_s": 1845.0
+    },
+    {
+      "file": "trace_213586_http---www.facebook.com",
+      "samples": 244,
+      "last_timestamp_s": 1215.0
+    },
+    {
+      "file": "trace_214390_http---www.amazon.com",
+      "samples": 228,
+      "last_timestamp_s": 1135.0
+    },
+    {
+      "file": "trace_215252_http---www.msn.com",
+      "samples": 331,
+      "last_timestamp_s": 1650.0
+    },
+    {
+      "file": "trace_216826_http---www.amazon.com",
+      "samples": 303,
+      "last_timestamp_s": 1510.0
+    },
+    {
+      "file": "trace_26689_http---www.amazon.com",
+      "samples": 367,
+      "last_timestamp_s": 1830.0
+    },
+    {
+      "file": "trace_28838_http---www.amazon.com",
+      "samples": 372,
+      "last_timestamp_s": 1855.0
+    },
+    {
+      "file": "trace_28919_http---www.google.com-mobile-",
+      "samples": 367,
+      "last_timestamp_s": 1830.0
+    },
+    {
+      "file": "trace_30637_http---www.amazon.com",
+      "samples": 206,
+      "last_timestamp_s": 1025.0
+    },
+    {
+      "file": "trace_32551_http---www.amazon.com",
+      "samples": 252,
+      "last_timestamp_s": 1255.0
+    },
+    {
+      "file": "trace_397686_http---www.facebook.com",
+      "samples": 369,
+      "last_timestamp_s": 1840.0
+    },
+    {
+      "file": "trace_5294_http---www.youtube.com",
+      "samples": 372,
+      "last_timestamp_s": 1855.0
+    },
+    {
+      "file": "trace_5642_http---www.youtube.com",
+      "samples": 299,
+      "last_timestamp_s": 1490.0
+    },
+    {
+      "file": "trace_632966_http---www.yahoo.com",
+      "samples": 225,
+      "last_timestamp_s": 1120.0
+    },
+    {
+      "file": "trace_663494_http---www.facebook.com",
+      "samples": 282,
+      "last_timestamp_s": 1405.0
+    },
+    {
+      "file": "trace_665192_http---www.facebook.com",
+      "samples": 373,
+      "last_timestamp_s": 1860.0
+    },
+    {
+      "file": "trace_665208_http---www.yahoo.com",
+      "samples": 215,
+      "last_timestamp_s": 1070.0
+    },
+    {
+      "file": "trace_6780_http---www.facebook.com",
+      "samples": 369,
+      "last_timestamp_s": 1840.0
+    },
+    {
+      "file": "trace_7190_http---www.yahoo.com",
+      "samples": 353,
+      "last_timestamp_s": 1760.0
+    },
+    {
+      "file": "trace_7256_http---www.facebook.com",
+      "samples": 312,
+      "last_timestamp_s": 1555.0
+    },
+    {
+      "file": "trace_7289_http---www.yahoo.com",
+      "samples": 299,
+      "last_timestamp_s": 1490.0
+    },
+    {
+      "file": "trace_7451_http---www.yahoo.com",
+      "samples": 272,
+      "last_timestamp_s": 1355.0
+    },
+    {
+      "file": "trace_7540_http---www.yahoo.com",
+      "samples": 311,
+      "last_timestamp_s": 1550.0
+    },
+    {
+      "file": "trace_797172_http---www.yahoo.com",
+      "samples": 125,
+      "last_timestamp_s": 620.0
+    },
+    {
+      "file": "trace_797466_http---www.amazon.com",
+      "samples": 354,
+      "last_timestamp_s": 1765.0
+    },
+    {
+      "file": "trace_797700_http---www.yahoo.com",
+      "samples": 329,
+      "last_timestamp_s": 1640.0
+    },
+    {
+      "file": "trace_799296_http---www.amazon.com",
+      "samples": 371,
+      "last_timestamp_s": 1850.0
+    },
+    {
+      "file": "trace_799448_http---www.facebook.com",
+      "samples": 344,
+      "last_timestamp_s": 1715.0
+    },
+    {
+      "file": "trace_805936_http---www.youtube.com",
+      "samples": 245,
+      "last_timestamp_s": 1220.0
+    },
+    {
+      "file": "trace_806172_http---www.amazon.com",
+      "samples": 372,
+      "last_timestamp_s": 1855.0
+    },
+    {
+      "file": "trace_806330_http---www.amazon.com",
+      "samples": 370,
+      "last_timestamp_s": 1845.0
+    },
+    {
+      "file": "trace_8299_http---www.amazon.com",
+      "samples": 327,
+      "last_timestamp_s": 1630.0
+    },
+    {
+      "file": "trace_849842_http---www.facebook.com",
+      "samples": 362,
+      "last_timestamp_s": 1805.0
+    },
+    {
+      "file": "trace_866_http---www.amazon.com",
+      "samples": 369,
+      "last_timestamp_s": 1840.0
+    },
+    {
+      "file": "trace_87304_http---www.msn.com",
+      "samples": 331,
+      "last_timestamp_s": 1650.0
+    },
+    {
+      "file": "trace_8747_http---www.amazon.com",
+      "samples": 270,
+      "last_timestamp_s": 1345.0
+    },
+    {
+      "file": "trace_8996_http---www.facebook.com",
+      "samples": 305,
+      "last_timestamp_s": 1520.0
+    },
+    {
+      "file": "trace_901648_http---www.amazon.com",
+      "samples": 357,
+      "last_timestamp_s": 1780.0
+    },
+    {
+      "file": "trace_909_http---www.yahoo.com",
+      "samples": 306,
+      "last_timestamp_s": 1525.0
+    },
+    {
+      "file": "trace_925800_http---www.ebay.com",
+      "samples": 372,
+      "last_timestamp_s": 1855.0
+    },
+    {
+      "file": "trace_925806_http---www.amazon.com",
+      "samples": 354,
+      "last_timestamp_s": 1765.0
+    },
+    {
+      "file": "trace_925960_http---www.ebay.com",
+      "samples": 34,
+      "last_timestamp_s": 165.0
+    },
+    {
+      "file": "trace_9370_http---www.youtube.com",
+      "samples": 360,
+      "last_timestamp_s": 1795.0
+    },
+    {
+      "file": "trace_939562_http---www.google.com-mobile-",
+      "samples": 367,
+      "last_timestamp_s": 1830.0
+    },
+    {
+      "file": "trace_939592_http---www.facebook.com",
+      "samples": 372,
+      "last_timestamp_s": 1855.0
+    },
+    {
+      "file": "trace_939618_http---www.amazon.com",
+      "samples": 337,
+      "last_timestamp_s": 1680.0
+    },
+    {
+      "file": "trace_940760_http---www.youtube.com",
+      "samples": 306,
+      "last_timestamp_s": 1525.0
+    },
+    {
+      "file": "trace_941752_http---www.facebook.com",
+      "samples": 191,
+      "last_timestamp_s": 950.0
+    },
+    {
+      "file": "trace_941778_http---www.youtube.com",
+      "samples": 189,
+      "last_timestamp_s": 940.0
+    },
+    {
+      "file": "trace_942092_http---www.facebook.com",
+      "samples": 151,
+      "last_timestamp_s": 750.0
+    },
+    {
+      "file": "trace_942154_http---www.ebay.com",
+      "samples": 63,
+      "last_timestamp_s": 310.0
+    },
+    {
+      "file": "trace_942598_http---www.youtube.com",
+      "samples": 43,
+      "last_timestamp_s": 210.0
+    },
+    {
+      "file": "train.oslo-vestby-report.2011-02-11_1618CET.log",
+      "samples": 1586,
+      "last_timestamp_s": 1654.484
+    },
+    {
+      "file": "train.oslo-vestby-report.2011-02-14_0644CET.log",
+      "samples": 2320,
+      "last_timestamp_s": 2430.866
+    },
+    {
+      "file": "train.vestby-oslo-report.2011-02-11_1530CET.log",
+      "samples": 1705,
+      "last_timestamp_s": 1782.644
+    },
+    {
+      "file": "train.vestby-oslo-report.2011-02-14_1728CET.log",
+      "samples": 1521,
+      "last_timestamp_s": 1588.179
+    },
+    {
+      "file": "tram.jernbanetorget-ljabru-report.2010-12-09_1222CET.log",
+      "samples": 1037,
+      "last_timestamp_s": 1112.031
+    },
+    {
+      "file": "tram.jernbanetorget-ljabru-report.2010-12-09_1310CET.log",
+      "samples": 1076,
+      "last_timestamp_s": 1139.811
+    },
+    {
+      "file": "tram.jernbanetorget-ljabru-report.2010-12-16_1100CET.log",
+      "samples": 1121,
+      "last_timestamp_s": 1182.564
+    },
+    {
+      "file": "tram.jernbanetorget-ljabru-report.2010-12-22_0826CET.log",
+      "samples": 1129,
+      "last_timestamp_s": 1187.384
+    },
+    {
+      "file": "tram.jernbanetorget-ljabru-report.2011-01-06_0749CET.log",
+      "samples": 1229,
+      "last_timestamp_s": 1286.828
+    },
+    {
+      "file": "tram.jernbanetorget-universitetssykehuset-report.2010-11-23_1606CET.log",
+      "samples": 1345,
+      "last_timestamp_s": 1413.227
+    },
+    {
+      "file": "tram.ljabru-jernbanetorget-report.2010-12-09_1334CET.log",
+      "samples": 1135,
+      "last_timestamp_s": 1195.196
+    },
+    {
+      "file": "tram.ljabru-jernbanetorget-report.2010-12-16_1215CET.log",
+      "samples": 1180,
+      "last_timestamp_s": 1250.407
+    },
+    {
+      "file": "tram.ljabru-jernbanetorget-report.2010-12-21_1134CET.log",
+      "samples": 1167,
+      "last_timestamp_s": 1233.07
+    },
+    {
+      "file": "tram.ljabru-jernbanetorget-report.2010-12-21_1225CET.log",
+      "samples": 1066,
+      "last_timestamp_s": 1127.457
+    },
+    {
+      "file": "tram.ljabru-jernbanetorget-report.2010-12-22_0800CET.log",
+      "samples": 1261,
+      "last_timestamp_s": 1333.682
+    },
+    {
+      "file": "tram.ljabru-jernbanetorget-report.2010-12-22_0849CET.log",
+      "samples": 1131,
+      "last_timestamp_s": 1189.539
+    },
+    {
+      "file": "tram.ljabru-jernbanetorget-report.2011-01-04_0820CET.log",
+      "samples": 1281,
+      "last_timestamp_s": 1355.6
+    },
+    {
+      "file": "tram.ljabru-jernbanetorget-report.2011-01-05_0819CET.log",
+      "samples": 1187,
+      "last_timestamp_s": 1253.901
+    },
+    {
+      "file": "tram.ljabru-jernbanetorget-report.2011-01-06_0814CET.log",
+      "samples": 1450,
+      "last_timestamp_s": 1529.908
+    },
+    {
+      "file": "tram.ljabru-jernbanetorget-report.2011-01-31_1045CET.log",
+      "samples": 1072,
+      "last_timestamp_s": 1121.358
+    },
+    {
+      "file": "tram.ljabru-jernbanetorget-report.2011-02-02_1345CET.log",
+      "samples": 1162,
+      "last_timestamp_s": 1224.588
+    }
+  ],
+  "skipped": [
+    {
+      "file": ".gitkeep",
+      "reason": "too_few_samples"
+    }
+  ]
+}
