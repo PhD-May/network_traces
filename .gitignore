@@ -12,3 +12,7 @@ raw_traces/fcc/2014*/
 # Pensieve-style train inputs (local): time_s + Mbit/s per line
 intermediate/pensieve_train/train/*
 !intermediate/pensieve_train/train/.gitkeep
+
+# Local plot tooling
+.venv/
+.matplotlib/

@@ -14,9 +14,10 @@ Este repositorio deve ficar irmao de `mec-streaming-framework` (ex.: `doctor/net
 | `raw_traces/belgium/` | Dataset 4G/LTE Belgium (`logs_all.zip`, `extracted/*.log`). |
 | `raw_traces/hsdpa/` | Logs Norway HSDPA (mirror Simula, pastas espelhadas pelo `wget`). |
 | `raw_traces/fcc/` | Tarball FCC + extracao/CSV quando disponivel. |
-| `intermediate/pensieve_train/train/` | Traces cooked estilo Pensieve (`time_s throughput_Mbit/s`) para merge de treino. |
-| `cooked_traces/train/` | Merge em JSON (`original_traces_train_merged_throughput_kbps.*`). |
-| `cooked_traces/{belgium,hsdpa,fcc}/` | Um JSON por trace para o framework/HAS. |
+| `intermediate/pensieve_train/` | Inputs/sidecars estilo Pensieve; merge agregado (`original_traces_train_merged_*`) fica aqui (nao sobe para o HAS). |
+| `cooked_traces/train/` | Um JSON por trace individual (sem arquivos de merge). |
+| `cooked_traces/{belgium,hsdpa}/` | Um JSON por trace para o framework/HAS. |
+| `plots/` | PNGs e CSV de sumario dos cooked traces. |
 
 ## Download dos raw traces
 
@@ -57,6 +58,17 @@ python3 scripts/convert_pensieve_raw_traces_to_framework.py \
 ```
 
 Para FCC: `curr_webget_*.csv` -> bytes/s por sessao (`fcc_curr_webget_csv_to_bytesec_traces.py`) -> JSON (`convert_pensieve_raw_traces_to_framework.py`).
+
+## Graficos dos cooked traces
+
+Gera PNGs (duracao, min/max/media de throughput por tipo) em `plots/`:
+
+```bash
+./scripts/plot_cooked_traces.sh
+# ou: .venv/bin/python scripts/plot_cooked_trace_stats.py
+```
+
+Tipos: Belgium 4G/LTE, Norway HSDPA, FCC MBA. Saidas principais: `plots/overview_by_type.png`, `duration_by_type.png`, `throughput_extrema_by_type.png`, `duration_vs_mean_scatter.png`, `summary_stats.csv` e `plots/samples/<tipo>/`.
 
 ## Git
 

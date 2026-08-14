@@ -37,16 +37,16 @@ def main() -> None:
         "--out-json",
         type=Path,
         default=repo_root
-        / "cooked_traces"
-        / "train"
+        / "intermediate"
+        / "pensieve_train"
         / "original_traces_train_merged_throughput_kbps.json",
     )
     ap.add_argument(
         "--out-meta",
         type=Path,
         default=repo_root
-        / "cooked_traces"
-        / "train"
+        / "intermediate"
+        / "pensieve_train"
         / "original_traces_train_merged_throughput_kbps.meta.json",
     )
     args = ap.parse_args()
